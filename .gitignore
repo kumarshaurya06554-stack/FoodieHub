@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+build/
+
+# Environment secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# SQLite database files (local & WAL files)
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

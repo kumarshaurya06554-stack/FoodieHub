@@ -1,0 +1,13 @@
+{
+  "name": "foodiehub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FoodieHub full-stack recipe and kitchen discovery application",
+  "scripts": {
+    "dev": "node -e \"const { spawn } = require('node:child_process'); const opts = { stdio: 'inherit', shell: true }; const s = spawn('npm --prefix server run dev', opts); const c = spawn('npm --prefix client run dev', opts); const stop = () => { s.kill(); c.kill(); process.exit(0); }; process.on('SIGINT', stop); process.on('SIGTERM', stop);\"",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build:client": "npm --prefix client run build",
+    "test": "npm --prefix server test && npm --prefix client test"
+  }
+}
