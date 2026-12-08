@@ -238,4 +238,5 @@ Store UI screenshots of FoodieHub (Home, Explore, Recipe Details, My Kitchen, Cr
 - Full-text search indexing with SQLite `FTS5`
 - Automated Playwright browser visual regression tests in CI
 #   F o o d i e H u b  
+ #   F o o d i e H u b  
  
